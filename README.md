@@ -103,3 +103,13 @@ This project is intended to be released under the MIT License. See the LICENSE f
 ---
 
 **Made with curiosity and passion for science by Adiyat Salam 🇧🇩**
+
+## 🌐 Live Demo
+
+Try Chemistry Lab Simulator online:
+
+🚀 **Live Application:** https://chemistry-lab.ai.studio/
+
+💻 **GitHub Repository:** https://github.com/adiyatsalam3-afk/-Chemistry-Lab-Simulator
+
+Explore the virtual chemistry laboratory and experience interactive science learning.
