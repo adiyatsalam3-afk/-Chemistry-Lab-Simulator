@@ -1,3 +1,4 @@
+
 # 🧪 Chemistry Lab Simulator
 
 ### An Interactive Virtual Chemistry Laboratory
@@ -113,3 +114,7 @@ Try Chemistry Lab Simulator online:
 💻 **GitHub Repository:** https://github.com/adiyatsalam3-afk/-Chemistry-Lab-Simulator
 
 Explore the virtual chemistry laboratory and experience interactive science learning.
+
+<img width="1366" height="768" alt="My Google AI Studio App - Google Chrome 12_8_2026 7_00_53 PM" src="https://github.com/user-attachments/assets/b6221929-731e-4794-9e3a-740d6ade496f" />
+<img width="1366" height="768" alt="My Google AI Studio App - Google Chrome 12_8_2026 7_02_23 PM" src="https://github.com/user-attachments/assets/956cdc0f-2ce9-4510-a982-4e0a1eb087ce" />
+<img width="1366" height="768" alt="My Google AI Studio App - Google Chrome 12_8_2026 7_02_41 PM" src="https://github.com/user-attachments/assets/c15742b3-2878-4fad-b300-cc2d1ca8b33e" />
