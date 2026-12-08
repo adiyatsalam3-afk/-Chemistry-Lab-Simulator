@@ -1,0 +1,6 @@
+{
+  "name": "Chemistry Lab Simulator",
+  "description": "An interactive Chemistry Laboratory Simulator where players can explore elements, compounds, mixtures, reactions, temperature changes, and different physical states.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

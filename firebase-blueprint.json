@@ -1,0 +1,14 @@
+{
+  "collections": {
+    "users": {
+      "description": "User profiles and game progress.",
+      "fields": {
+        "score": "number",
+        "stats": "map",
+        "discoveries": "array",
+        "settings": "map",
+        "updatedAt": "timestamp"
+      }
+    }
+  }
+}
